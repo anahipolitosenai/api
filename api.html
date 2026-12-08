@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hipólito Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>HIPÓLITO STORE</h1>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+        <button onclick="mostrarCarrinho()">
+            🛒 Carrinho (<span id="quantidade">0</span>)
+        </button>
+    </nav>
+</header>
+
+<section class="banner" id="inicio">
+    <h2>Vista seu estilo.</h2>
+    <p>Descubra a nova coleção.</p>
+    <a href="#produtos">COMPRAR AGORA</a>
+</section>
+
+<main id="produtos">
+    <h2>Nossa coleção</h2>
+
+    <input
+        type="text"
+        id="pesquisa"
+        placeholder="Pesquisar roupas..."
+        oninput="buscarProdutos()"
+    >
+
+    <div id="listaProdutos" class="produtos"></div>
+</main>
+
+<section id="contato">
+    <h2>Hipólito Store</h2>
+    <p>Seu estilo começa aqui.</p>
+</section>
+
+<div id="carrinho" class="carrinho">
+    <button onclick="fecharCarrinho()">Fechar ✖</button>
+    <h2>Meu carrinho</h2>
+    <div id="itensCarrinho"></div>
+    <h3>Total: R$ <span id="total">0.00</span></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
