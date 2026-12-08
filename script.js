@@ -13,10 +13,34 @@ const produtos = [
         imagem: "https://acdn-us.mitiendanube.com/stores/003/936/354/products/img_2004-88d285d887e215985017543284722932-480-0.webp"
     },
     {
-        nome: "Vestido",
+        nome: "Saia longa",
+        preco: 100.90,
+        categoria: "Saia",
+        imagem: "https://acdn-us.mitiendanube.com/stores/003/936/354/products/foto-22-11-2025-11-48-09-4-1-42c07ca56cb802e1a217638965351522-1024-1024.webp"
+    },
+    { 
+    nome: "Vestido",
         preco: 129.90,
         categoria: "vestido",
         imagem: "https://acdn-us.mitiendanube.com/stores/003/936/354/products/img_2484-9931d0f7ac17e9737d17490350007817-1024-1024.webp"
+    },
+    { 
+    nome: "Macacão",
+        preco: 150.00,
+        categoria: "macacção",
+        imagem: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvBy7B6VaxsJJ5OAqmOddQhFLCStldP-XWufB3f75AiM5lMKiC1Uh8OYo&s=10"
+    },
+    { 
+    nome: "Saia curtinha",
+        preco: 90.00,
+        categoria: "saia curtinha",
+        imagem: "https://acdn-us.mitiendanube.com/stores/003/936/354/products/foto-23-11-2025-11-45-28-54-acad86bc634fb5961c17655775476682-480-0.webp"
+    },
+    { 
+    nome: "Vestido costas nua",
+        preco: 120.00,
+        categoria: "vestido costas nua",
+        imagem: "https://acdn-us.mitiendanube.com/stores/003/936/354/products/img_8900-c34cd5f756990f1a7c17865528949205-480-0.webp"
     },
     {
         nome: "Moletom",
